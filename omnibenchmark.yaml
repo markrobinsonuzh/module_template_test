@@ -1,0 +1,26 @@
+# OmniBenchmark Module Configuration
+# This file defines the execution semantics for your module
+
+entrypoints:
+  # Default entrypoint for this module
+  default: run.R
+
+environments:
+  apptainer: env/container.sif
+
+# Module metadata (execution-related only)
+# For citation and attribution, see CITATION.cff
+module:
+  name: module-test
+  version: "1.0.0"
+
+# Optional: Resource requirements (future extension)
+# resources:
+#   memory: 4GB
+#   cpu: 2
+#   time: 1h
+
+# Optional: Container specifications (future extension)
+# containers:
+#   docker: your-org/your-module:1.0.0
+#   singularity: your-module.sif
